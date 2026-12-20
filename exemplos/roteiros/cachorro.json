@@ -1,0 +1,32 @@
+{
+  "titulo": "Nessa cidade, é o cachorro que leva o dono pra passear.",
+  "falas": [
+    "Nessa cidade, é o cachorro que leva o dono pra passear.",
+    "Todo dia, às seis da tarde, o Bolinha late na porta e me chama.",
+    "Ele escolhe o caminho. Ele escolhe a hora. E não gosta que eu pare pra conversar.",
+    "O meu pai só vê televisão depois que o cachorro deixa.",
+    "E a minha professora chegou atrasada porque o cachorro dela quis cheirar uma árvore.",
+    "Na praça tem uma placa: proibido gente sem cachorro.",
+    "Só que ontem o Bolinha não me chamou.",
+    "Seis horas. Seis e meia. Sete. Nada.",
+    "Eu fiquei na porta, igual um bobo, esperando.",
+    "Fui procurar. Ele tava deitado na minha cama, doente.",
+    "Aí eu fiz o que ninguém nessa cidade nunca fez.",
+    "Peguei ele no colo e levei pra passear.",
+    "A cidade inteira parou pra olhar. E o Bolinha abanou o rabo o caminho todo.",
+    "Hoje a gente reveza. Mas quem escolhe o caminho ainda é ele."
+  ],
+  "pecas_que_servem": [
+    "cachorro",
+    "relogio",
+    "porta",
+    "tv",
+    "sofa",
+    "arvore",
+    "placa",
+    "cama",
+    "coracao",
+    "multidao",
+    "cenarios: rua, sala, escola, praca, quarto, parque"
+  ]
+}

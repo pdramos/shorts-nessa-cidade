@@ -1,0 +1,28 @@
+{
+  "titulo": "Nessa cidade, todo segredo vira um balão em cima da cabeça.",
+  "falas": [
+    "Nessa cidade, todo segredo vira um balão em cima da cabeça.",
+    "Não adianta esconder. Pensou no segredo, o balão sobe.",
+    "O meu pai comprou um presente pra minha mãe. Balão.",
+    "A minha professora não corrigiu as provas. Balão.",
+    "E o padeiro? O padeiro tem tanto balão que um dia saiu voando.",
+    "Eu nunca tive balão nenhum. Sempre contei tudo.",
+    "Só que semana passada apareceu um balão em cima de mim.",
+    "E eu não sabia qual era o segredo.",
+    "Todo mundo na rua olhando. A minha mãe perguntando. E eu sem saber.",
+    "Fiquei três dias com aquele balão.",
+    "Aí chegou o meu aniversário. Abri a porta de casa e a cidade inteira tava lá dentro.",
+    "O segredo não era meu. Era uma festa surpresa.",
+    "E o balão? Estourou sozinho, na hora do parabéns."
+  ],
+  "pecas_que_servem": [
+    "baloes",
+    "presente",
+    "papel",
+    "porta",
+    "bolo",
+    "calendario",
+    "interrogacao",
+    "cenarios: praca, rua, escola, loja, sala, ceu"
+  ]
+}

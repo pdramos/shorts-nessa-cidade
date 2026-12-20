@@ -1,0 +1,33 @@
+{
+  "titulo": "Nessa cidade, tudo que alguém esquece vai parar na casa do vizinho.",
+  "falas": [
+    "Nessa cidade, tudo que alguém esquece vai parar na casa do vizinho.",
+    "Esqueceu o guarda-chuva? Tá no vizinho. Esqueceu o celular? Vizinho.",
+    "O meu pai esqueceu o aniversário da minha mãe. O bolo apareceu na mesa do vizinho.",
+    "A minha professora esqueceu a prova. Trinta provas no sofá da vizinha.",
+    "Ninguém aqui tranca a porta. Não adianta.",
+    "Só que o nosso vizinho é o seu Anselmo. E ele nunca devolve nada.",
+    "A casa dele tem três bicicletas, quarenta guarda-chuvas e um cachorro que era nosso.",
+    "Um dia a minha avó começou a esquecer as coisas. O bolo no forno. A porta aberta. O meu nome.",
+    "E eu fiquei com medo. Porque tudo que ela esquecia ia pra casa dele.",
+    "Aí o seu Anselmo bateu na nossa porta. Com uma mala.",
+    "Dentro tinha tudo. O celular. O guarda-chuva. E um papel com o meu nome.",
+    "Ele falou: eu guardo, pra ninguém perder.",
+    "Hoje o seu Anselmo janta aqui todo dia.",
+    "Ele só esquece de ir embora."
+  ],
+  "pecas_que_servem": [
+    "guarda-chuva",
+    "celular",
+    "bolo",
+    "mesa",
+    "papel",
+    "sofa",
+    "porta",
+    "bicicleta",
+    "cachorro",
+    "mala",
+    "elenco novo: anselmo (careca, bigode)",
+    "cenarios: rua, sala, cozinha, escola"
+  ]
+}

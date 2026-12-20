@@ -5,3 +5,10 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# gerados pelos verificadores e pela voz
+*.faixa.jpg
+*.raw.wav
+*.cut.wav
+*.16k.wav
+__pycache__/

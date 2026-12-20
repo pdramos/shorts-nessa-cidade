@@ -1,0 +1,28 @@
+{
+  "titulo": "Nessa cidade, o sol só vai embora quando todo mundo chega em casa.",
+  "falas": [
+    "Nessa cidade, o sol só vai embora quando todo mundo chega em casa.",
+    "É sério. Se alguém se atrasa, o dia não acaba.",
+    "Uma vez o ônibus quebrou e ficou de tarde por dois dias.",
+    "A minha professora adora. Ela fala que assim dá tempo de passar mais lição.",
+    "O padeiro odeia. Ele acorda às quatro, e às quatro ainda é ontem.",
+    "Por isso todo mundo aqui corre pra casa. Menos o meu avô.",
+    "O meu avô anda devagar. Bem devagar.",
+    "Toda tarde a cidade inteira fica na janela, esperando ele chegar.",
+    "Um dia eu perguntei: vô, por que o senhor não anda mais rápido?",
+    "Ele parou. Olhou pro céu laranja. E falou:",
+    "Porque a sua avó gostava do pôr do sol. E assim ele dura mais.",
+    "Desde esse dia, eu volto pra casa andando do lado dele.",
+    "Bem devagar."
+  ],
+  "pecas_que_servem": [
+    "sol",
+    "relogio",
+    "onibus",
+    "casa",
+    "calendario",
+    "coracao",
+    "clima tarde em quase tudo",
+    "cenarios: rua, praca, escola, loja, parque"
+  ]
+}

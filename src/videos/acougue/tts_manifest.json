@@ -1,0 +1,35 @@
+{
+ "voice": "VoiceStudio/omnivoice: clone de voz_ref/referencia.wav",
+ "lines": [
+  "Uma bruxa amaldiçoou o açougue da minha cidade.",
+  "A maldição era simples: ninguém podia chorar ali dentro.",
+  "Quem chorasse, a carne virava chumbo.",
+  "E mais grave: quem não chorasse perdia o gosto da carne para sempre.",
+  "O dono do açougue decidiu testar isso num menino de sete anos.",
+  "Ele pegou um pano de prato e começou a enrolar uma trolha de linguiça.",
+  "O menino segurou o choro. Segurou. Segurou.",
+  "Mas o cheiro de linguiça chegou antes.",
+  "Foi quando ele soltou o primeiro soluço.",
+  "E a linguiça virou chumbo bem na frente dele.",
+  "O açougueiro olhou para o menino e disse: foi a bruxa, não fui eu.",
+  "Mas quando o telefone tocou, ele largou tudo para atender.",
+  "Era a bruxa. Ela queria saber se o teste tinha dado certo.",
+  "O menino nunca mais chorou no açougue. Nunca mais comeu linguiça."
+ ],
+ "durations": [
+  2.344,
+  3.423,
+  2.268,
+  3.807,
+  3.499,
+  3.78,
+  2.644,
+  2.113,
+  1.938,
+  2.786,
+  3.546,
+  3.539,
+  3.151,
+  3.8
+ ]
+}

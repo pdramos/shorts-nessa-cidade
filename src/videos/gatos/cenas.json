@@ -1,0 +1,105 @@
+{
+  "cenas": [
+    { "fala": 0, "titulo": true },
+    { "fala": 0, "quando": "toda", "cenario": "praca", "itens": [
+      { "peca": "pessoa", "quem": "pai", "lugar": "esquerda", "tamanho": "medio", "boca": "fala", "muda": { "quando": "aparece", "olhos": "arregalados", "boca": "o" } },
+      { "peca": "pessoa", "quem": "menino", "lugar": "direita", "tamanho": "grande", "boca": "fala", "braco": "aponta", "vira": true },
+      { "peca": "gato", "lugar": "baixo", "tamanho": "pequeno", "entra": "aparece", "efeito": "cai" }
+    ] },
+
+    { "fala": 1, "cenario": "praca", "itens": [
+      { "peca": "pessoa", "quem": "menino", "tamanho": "rosto", "boca": "fala" }
+    ] },
+    { "fala": 1, "quando": "mentiu", "cenario": "liso", "itens": [
+      { "peca": "gato", "lugar": "baixo", "tamanho": "grande", "efeito": "pula" }
+    ], "letreiro": { "texto": "MIAU!", "lugar": "alto", "entra": "miau" } },
+
+    { "fala": 2, "cenario": "rua", "itens": [
+      { "peca": "pessoa", "quem": "pai", "lugar": "centro", "tamanho": "grande", "boca": "fala", "segura": "celular" }
+    ], "balao": { "texto": "já tô chegando!", "lugar": "centro" } },
+    { "fala": 2, "quando": "apareceram", "cenario": "sala", "itens": [
+      { "peca": "sofa", "lugar": "baixo", "tamanho": "grande" },
+      { "peca": "gato", "sobre": "sofa", "lugar": "esquerda", "tamanho": "pequeno", "entra": "três", "efeito": "cai" },
+      { "peca": "gato", "sobre": "sofa", "lugar": "centro", "tamanho": "pequeno", "entra": "gatos", "efeito": "cai", "cor": "cinza" },
+      { "peca": "gato", "sobre": "sofa", "lugar": "direita", "tamanho": "pequeno", "entra": "no", "efeito": "cai", "cor": "creme" }
+    ] },
+
+    { "fala": 3, "cenario": "escola", "itens": [
+      { "peca": "pessoa", "quem": "professora", "lugar": "esquerda", "tamanho": "grande", "boca": "fala", "braco": "aponta" },
+      { "peca": "pessoa", "quem": "menino", "lugar": "direita", "tamanho": "medio", "olhos": "arregalados", "boca": "reta" }
+    ], "balao": { "texto": "vai ser fácil!", "lugar": "esquerda", "entra": "prova" } },
+    { "fala": 3, "quando": "um", "cenario": "escola", "itens": [
+      { "peca": "mesa", "lugar": "baixo", "tamanho": "grande" },
+      { "peca": "gato", "sobre": "mesa", "tamanho": "medio", "entra": "gato", "efeito": "cai" }
+    ] },
+
+    { "fala": 4, "cenario": "praca", "itens": [
+      { "peca": "pessoa", "quem": "prefeito", "tamanho": "rosto", "olhos": "arregalados", "boca": "reta" }
+    ] },
+    { "fala": 4, "quando": "tem", "cenario": "praca", "itens": [
+      { "peca": "placa", "lugar": "alto", "tamanho": "grande", "titulo": "GATOS", "de": 0, "ate": 2000 },
+      { "peca": "gato", "lugar": "baixo-esquerda", "tamanho": "medio", "efeito": "pula" },
+      { "peca": "gato", "lugar": "baixo", "tamanho": "medio", "efeito": "pula", "cor": "cinza" },
+      { "peca": "gato", "lugar": "baixo-direita", "tamanho": "medio", "efeito": "pula", "cor": "creme" }
+    ] },
+
+    { "fala": 5, "cenario": "praca", "multidao": { "boca": "fala" }, "itens": [
+      { "peca": "pessoa", "quem": "menino", "lugar": "centro", "tamanho": "grande", "boca": "fala", "braco": "ombros" }
+    ] },
+    { "fala": 5, "quando": "até", "cenario": "liso", "cor": "coral", "itens": [
+      { "peca": "pessoa", "quem": "menino", "tamanho": "rosto", "olhos": "arregalados", "boca": "reta" }
+    ] },
+
+    { "fala": 6, "cenario": "cozinha", "itens": [
+      { "peca": "pessoa", "quem": "avó", "lugar": "esquerda", "tamanho": "grande", "boca": "reta" },
+      { "peca": "pessoa", "quem": "vizinha", "lugar": "direita", "tamanho": "grande", "olhos": "felizes", "boca": "sorriso", "segura": "bolo", "vira": true }
+    ] },
+    { "fala": 6, "quando": "falou", "cenario": "cozinha", "itens": [
+      { "peca": "pessoa", "quem": "avó", "tamanho": "rosto", "boca": "fala" }
+    ], "balao": { "texto": "tá horrível!", "lugar": "centro", "entra": "tá" } },
+
+    { "fala": 7, "cenario": "rua", "itens": [
+      { "peca": "pessoa", "quem": "menino", "lugar": "esquerda", "tamanho": "medio", "boca": "reta", "muda": { "quando": "janela", "olhos": "arregalados", "boca": "o" } },
+      { "peca": "casa", "lugar": "direita", "tamanho": "medio", "cor": "rosa" },
+      { "peca": "bola", "lugar": "centro", "tamanho": "pequeno", "entra": "quebrei", "efeito": "gira" }
+    ], "letreiro": { "texto": "CRASH!", "lugar": "alto", "entra": "janela" } },
+
+    { "fala": 8, "cenario": "rua", "itens": [
+      { "peca": "pessoa", "quem": "vizinha", "lugar": "esquerda", "tamanho": "grande", "boca": "fala", "olhos": "tristes" },
+      { "peca": "pessoa", "quem": "menino", "lugar": "direita", "tamanho": "medio", "olhos": "arregalados", "boca": "reta", "vira": true }
+    ], "balao": { "texto": "foi você?", "lugar": "esquerda", "entra": "foi" } },
+    { "fala": 8, "quando": "falei", "cenario": "rua", "itens": [
+      { "peca": "pessoa", "quem": "menino", "tamanho": "rosto", "boca": "fala", "olhos": "tristes" }
+    ], "balao": { "texto": "fui eu.", "lugar": "centro", "entra": "fui" } },
+
+    { "fala": 9, "cenario": "rua", "itens": [
+      { "peca": "placa", "lugar": "centro", "tamanho": "grande", "titulo": "GATOS", "texto": "0" }
+    ] },
+    { "fala": 9, "quando": "fiquei", "cenario": "praca", "efeito": "confete", "itens": [
+      { "peca": "pessoa", "quem": "menino", "lugar": "centro", "tamanho": "grande", "olhos": "felizes", "boca": "riso", "segura": "trofeu" }
+    ] },
+
+    { "fala": 10, "cenario": "rua", "clima": "tarde", "itens": [
+      { "peca": "casa", "lugar": "direita", "tamanho": "grande" },
+      { "peca": "pessoa", "quem": "menino", "lugar": "esquerda", "tamanho": "medio", "boca": "sorriso" }
+    ] },
+    { "fala": 10, "quando": "mãe", "cenario": "sala", "clima": "tarde", "itens": [
+      { "peca": "pessoa", "quem": "mae", "lugar": "esquerda", "tamanho": "grande", "boca": "fala" },
+      { "peca": "pessoa", "quem": "menino", "lugar": "direita", "tamanho": "medio", "boca": "reta", "vira": true }
+    ], "balao": { "texto": "como foi o dia?", "lugar": "esquerda", "entra": "como" } },
+
+    { "fala": 11, "cenario": "sala", "clima": "tarde", "itens": [
+      { "peca": "pessoa", "quem": "menino", "tamanho": "rosto", "boca": "fala", "muda": { "quando": "normal", "olhos": "felizes", "boca": "sorriso" } },
+      { "peca": "gato", "lugar": "alto-direita", "tamanho": "pequeno", "entra": "normal", "efeito": "cai" }
+    ], "balao": { "texto": "normal.", "lugar": "centro", "entra": "normal" } },
+
+    { "fala": 12, "cenario": "quarto", "clima": "noite", "itens": [
+      { "peca": "cama", "lugar": "baixo", "tamanho": "grande" },
+      { "peca": "gato", "sobre": "cama", "lugar": "direita", "tamanho": "medio" },
+      { "peca": "zzz", "lugar": "alto-direita", "tamanho": "medio", "efeito": "flutua" }
+    ] },
+    { "fala": 13, "cenario": "quarto", "clima": "noite", "efeito": "coracoes", "efeitoQuando": "normal", "itens": [
+      { "peca": "gato", "lugar": "baixo", "tamanho": "grande", "efeito": "pulsa" }
+    ], "letreiro": { "texto": "NORMAL", "lugar": "alto", "entra": "normal", "cor": "amarelo" } }
+  ]
+}
